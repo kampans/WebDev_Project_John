@@ -14,5 +14,4 @@ contactForm.addEventListener('submit', event => {
 	}
 
 	contactStatus.textContent = 'Thanks for reaching out! Send the draft from your email app. When we reply, we will use the address you provided.';
-	// window.location.href = contactForm.action + '?subject=' + subject + '&body=' + body; // Uncomment this line to enable the mailto functionality
 });
