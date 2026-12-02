@@ -9,10 +9,11 @@ contactForm.addEventListener('submit', event => {
 	const body = encodeURIComponent([
 		fields.get('message'),
 		'',
-		'Name: ' + fields.get('name'),
+		'First_Name: ' + fields.get('first_name'),
+		'Last_Name: ' + fields.get('last_name'),
 		'Email: ' + fields.get('email')
 	].join('\r\n'));
 
 	contactStatus.textContent = 'Thanks for reaching out! Send the draft from your email app. When we reply, we will use the address you provided.';
-	window.location.href = contactForm.action + '?subject=' + subject + '&body=' + body;
+	// window.location.href = contactForm.action + '?subject=' + subject + '&body=' + body; // Uncomment this line to enable the mailto functionality
 });
